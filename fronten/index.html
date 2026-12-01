@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Incidencias del centro</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div><p class="eyebrow">CENTRO · MESA DE AYUDA</p><h1>Incidencias</h1><p class="muted">Registra problemas y consulta su seguimiento.</p></div><button id="logout" class="quiet hidden">Cerrar sesión</button></header>
+<main>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <section id="auth" class="columns">
+    <form id="loginForm" class="card"><h2>Iniciar sesión</h2><label>Email<input name="email" type="email" required></label><label>Contraseña<input name="password" type="password" required></label><button>Entrar</button></form>
+    <form id="registerForm" class="card"><h2>Crear cuenta</h2><label>Nombre<input name="nombre" required></label><label>Email<input name="email" type="email" required></label><label>Contraseña (mínimo 6)<input name="password" type="password" minlength="6" required></label><div class="columns two"><label>Aula<input name="n_aula" type="number" min="1" required></label><label>Equipo<input name="n_equipo" type="number" min="1" required></label></div><button class="secondary">Registrarme</button></form>
+  </section>
+  <section id="workspace" class="hidden">
+    <div class="toolbar"><div><h2 id="welcome">Tu panel</h2><p class="muted" id="roleText"></p></div><button id="reload" class="secondary">Actualizar</button></div>
+    <div class="columns">
+      <form id="incidentForm" class="card"><h3>Nueva incidencia</h3><label>Título<input name="titulo" required maxlength="120"></label><label>Descripción<textarea name="descripcion" rows="5" required></textarea></label><button>Crear incidencia</button></form>
+      <section class="card"><div class="toolbar"><h3 id="listTitle">Mis incidencias</h3><span id="count" class="badge">0</span></div><div id="incidents" class="items"></div></section>
+    </div>
+    <section id="adminPanel" class="card hidden"><h3>Administración de usuarios</h3><div id="users" class="items"></div></section>
+  </section>
+</main><footer>Gestión de incidencias del centro</footer><script src="app.js"></script>
+</body></html>
