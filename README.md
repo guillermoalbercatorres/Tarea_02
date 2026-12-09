@@ -97,3 +97,7 @@ Estas descripciones resumen dónde se usan en este proyecto. Contrástalas con e
 ## AGENTS.md
 
 El archivo [`AGENTS.md`](AGENTS.md) recoge las tecnologías y convenciones que deben respetarse al continuar el proyecto, incluidas las restricciones académicas sobre bibliotecas y código visto en clase.
+
+## Parte para ponerla en un servidor
+
+
